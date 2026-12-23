@@ -1,0 +1,6 @@
+{
+  "name": "LedgerDesk",
+  "description": "Desktop stock inventory management and point-of-sale billing application for retail shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
